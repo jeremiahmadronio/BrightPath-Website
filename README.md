@@ -23,7 +23,7 @@
 
 ---
 
-## 📑 Table of Contents
+##  Table of Contents
 
 <details open>
 <summary>Click to expand</summary>
