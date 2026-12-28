@@ -188,7 +188,7 @@ export function ArticleAsymmetricAdvantage() {
                   We repositioned the entire company around the high-engagement use case, rebuilt the product roadmap around power user workflows, and reallocated marketing spend toward segments demonstrating early power user behaviors.
                 </p>
 
-                <div className="bg-gold/10 border-l-4 border-gold p-8 my-8">
+                <div className="bg-gold/10 border border-gold/20 rounded-lg p-6 sm:p-8 my-8">
                   <p className="text-xl text-gray-800 leading-relaxed mb-4">
                     <strong>Results within 12 months:</strong>
                   </p>
@@ -230,7 +230,7 @@ export function ArticleAsymmetricAdvantage() {
                   These unconventional indicators pointed to mid-sized markets our client had dismissed—cities like Boise, Raleigh, and Austin that didn't rank highly on traditional metrics but showed strong signals for the specific business model our client was deploying.
                 </p>
 
-                <div className="bg-green-50 border-l-4 border-green-600 p-8 my-8">
+                <div className="bg-green-50 border border-green-200 rounded-lg p-6 sm:p-8 my-8">
                   <p className="text-xl text-gray-800 font-medium leading-relaxed">
                     The result: entry into markets 18 months before competitors recognized the opportunity, establishing market leadership before competition intensified, and achieving profitability 40% faster than projections based on "optimal" markets.
                   </p>
@@ -281,7 +281,7 @@ export function ArticleAsymmetricAdvantage() {
                   <li className="pl-2">Designed advisory retainers that generated recurring revenue</li>
                 </ul>
 
-                <div className="bg-navy/5 border-l-4 border-navy p-8 my-8">
+                <div className="bg-navy/5 border border-navy/10 rounded-lg p-6 sm:p-8 my-8">
                   <p className="text-xl text-gray-800 leading-relaxed mb-4">
                     <strong>Results over 24 months:</strong>
                   </p>
@@ -482,19 +482,19 @@ export function ArticleAsymmetricAdvantage() {
                 </p>
 
                 <div className="space-y-6 mb-8">
-                  <div className="border-l-4 border-gray-300 pl-6">
+                  <div className="bg-gray-50/70 border border-gray-200 rounded-lg p-5">
                     <p className="text-lg text-gray-600 mb-2">Standard question: "How satisfied are our customers?"</p>
                     <p className="text-lg text-navy font-medium">Better question: "What behaviors predict which customers will generate the most lifetime value?"</p>
                   </div>
-                  <div className="border-l-4 border-gray-300 pl-6">
+                  <div className="bg-gray-50/70 border border-gray-200 rounded-lg p-5">
                     <p className="text-lg text-gray-600 mb-2">Standard question: "What markets are growing fastest?"</p>
                     <p className="text-lg text-navy font-medium">Better question: "What markets show early signals that predict growth before it's obvious?"</p>
                   </div>
-                  <div className="border-l-4 border-gray-300 pl-6">
+                  <div className="bg-gray-50/70 border border-gray-200 rounded-lg p-5">
                     <p className="text-lg text-gray-600 mb-2">Standard question: "What are our competitors doing?"</p>
                     <p className="text-lg text-navy font-medium">Better question: "What are companies in adjacent industries doing that will eventually disrupt our industry?"</p>
                   </div>
-                  <div className="border-l-4 border-gray-300 pl-6">
+                  <div className="bg-gray-50/70 border border-gray-200 rounded-lg p-5">
                     <p className="text-lg text-gray-600 mb-2">Standard question: "What do customers say they want?"</p>
                     <p className="text-lg text-navy font-medium">Better question: "What do customer behaviors reveal about unarticulated needs?"</p>
                   </div>

@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { X, Mail, CheckCircle } from 'lucide-react'
 
 interface NewsletterModalProps {
@@ -10,6 +10,20 @@ export function NewsletterModal({ isOpen, onClose }: NewsletterModalProps) {
   const [email, setEmail] = useState('')
   const [isSubmitted, setIsSubmitted] = useState(false)
   const [isLoading, setIsLoading] = useState(false)
+
+  useEffect(() => {
+    if (!isOpen) return
+
+    const prevHtmlOverflow = document.documentElement.style.overflow
+    const prevBodyOverflow = document.body.style.overflow
+    document.documentElement.style.overflow = 'hidden'
+    document.body.style.overflow = 'hidden'
+
+    return () => {
+      document.documentElement.style.overflow = prevHtmlOverflow
+      document.body.style.overflow = prevBodyOverflow
+    }
+  }, [isOpen])
 
   if (!isOpen) return null
 
@@ -32,25 +46,22 @@ export function NewsletterModal({ isOpen, onClose }: NewsletterModalProps) {
   }
 
   return (
-    <div className="fixed inset-0 z-[10000] flex items-center justify-center p-4 animate-in fade-in duration-200">
+    <div className="fixed inset-0 z-[13000] flex items-center justify-center p-3 sm:p-4 overscroll-contain animate-in fade-in duration-200">
       {/* Backdrop */}
-      <div
-        className="absolute inset-0 bg-navy/80 backdrop-blur-sm"
-        onClick={onClose}
-      />
+      <div className="absolute inset-0 bg-navy/80 backdrop-blur-sm" />
 
       {/* Modal */}
-      <div className="relative bg-white rounded-sm shadow-2xl w-full max-w-md animate-in zoom-in-95 duration-200">
+      <div className="relative bg-white rounded-sm shadow-2xl w-full max-w-md max-h-[90svh] overflow-y-auto animate-in zoom-in-95 duration-200">
         {/* Close button */}
         <button
           onClick={onClose}
-          className="absolute top-4 right-4 text-gray-400 hover:text-navy transition-colors duration-200"
+          className="absolute top-3 right-3 sm:top-4 sm:right-4 text-gray-400 hover:text-navy transition-colors duration-200 p-1"
           aria-label="Close"
         >
-          <X className="w-6 h-6" />
+          <X className="w-5 h-5 sm:w-6 sm:h-6" />
         </button>
 
-        <div className="p-8">
+        <div className="p-6 sm:p-8">
           {!isSubmitted ? (
             <>
               {/* Header */}

@@ -189,7 +189,7 @@ export function DigitalTransformationModal({ isOpen, onClose }: DigitalTransform
             <div className="mb-12">
               <h3 className="text-2xl font-serif text-navy mb-6">Our Approach</h3>
               <div className="space-y-6">
-                <div className="border-l-2 border-gold pl-6 py-2">
+                <div className="bg-gray-50/70 border border-navy/10 rounded-lg p-5">
                   <h4 className="text-lg font-semibold text-navy mb-2">Phase 1: Digital Assessment (Weeks 1-3)</h4>
                   <p className="text-gray-700 mb-2">
                     Technology audit, process mapping, stakeholder interviews, and ROI modeling.
@@ -199,7 +199,7 @@ export function DigitalTransformationModal({ isOpen, onClose }: DigitalTransform
                   </p>
                 </div>
 
-                <div className="border-l-2 border-gold pl-6 py-2">
+                <div className="bg-gray-50/70 border border-navy/10 rounded-lg p-5">
                   <h4 className="text-lg font-semibold text-navy mb-2">Phase 2: Solution Design (Weeks 4-8)</h4>
                   <p className="text-gray-700 mb-2">
                     Architecture design, vendor selection, integration planning, and prototyping.
@@ -209,7 +209,7 @@ export function DigitalTransformationModal({ isOpen, onClose }: DigitalTransform
                   </p>
                 </div>
 
-                <div className="border-l-2 border-gold pl-6 py-2">
+                <div className="bg-gray-50/70 border border-navy/10 rounded-lg p-5">
                   <h4 className="text-lg font-semibold text-navy mb-2">Phase 3: Implementation (Months 3-9)</h4>
                   <p className="text-gray-700 mb-2">
                     Agile development sprints, testing, training, and phased rollouts.
@@ -219,7 +219,7 @@ export function DigitalTransformationModal({ isOpen, onClose }: DigitalTransform
                   </p>
                 </div>
 
-                <div className="border-l-2 border-gold pl-6 py-2">
+                <div className="bg-gray-50/70 border border-navy/10 rounded-lg p-5">
                   <h4 className="text-lg font-semibold text-navy mb-2">Phase 4: Optimization (Ongoing)</h4>
                   <p className="text-gray-700 mb-2">
                     Performance monitoring, user feedback integration, and continuous improvement.

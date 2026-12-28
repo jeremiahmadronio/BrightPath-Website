@@ -92,7 +92,7 @@ export function CaseStudyEcoEnergy() {
                     BrightPath Consulting partnered with EcoEnergy Systems to redesign their grid infrastructure, implement smart energy management technologies, and build capabilities for distributed renewable energy at scale. The 16-month engagement delivered transformative results: 92% grid efficiency, 2.5M tons of carbon emissions offset annually, 67% reduction in energy waste, and positioning as the leading renewable energy provider in their markets.
                   </p>
                   
-                  <div className="bg-green-50 border-l-4 border-green-600 p-6 rounded-r-lg">
+                  <div className="bg-green-50 border border-green-200 p-6 rounded-lg">
                     <h3 className="text-lg font-semibold text-navy mb-3">Key Results</h3>
                     <ul className="space-y-2">
                       <li className="text-gray-700 flex items-start">
@@ -186,7 +186,7 @@ export function CaseStudyEcoEnergy() {
                     </p>
                     
                     <div className="grid md:grid-cols-2 gap-6">
-                      <div className="border-l-2 border-red-400 pl-4">
+                      <div className="bg-gray-50/70 rounded-lg p-5 border border-navy/5">
                         <h4 className="font-semibold text-navy mb-2">Legacy Grid Architecture</h4>
                         <ul className="space-y-1 text-sm text-gray-600">
                           <li>• Point-to-point connections causing single points of failure</li>
@@ -197,7 +197,7 @@ export function CaseStudyEcoEnergy() {
                         </ul>
                       </div>
                       
-                      <div className="border-l-2 border-red-400 pl-4">
+                      <div className="bg-gray-50/70 rounded-lg p-5 border border-navy/5">
                         <h4 className="font-semibold text-navy mb-2">Intermittency Management</h4>
                         <ul className="space-y-1 text-sm text-gray-600">
                           <li>• 18-22% energy waste during oversupply periods</li>
@@ -208,7 +208,7 @@ export function CaseStudyEcoEnergy() {
                         </ul>
                       </div>
                       
-                      <div className="border-l-2 border-red-400 pl-4">
+                      <div className="bg-gray-50/70 rounded-lg p-5 border border-navy/5">
                         <h4 className="font-semibold text-navy mb-2">Performance Gaps</h4>
                         <ul className="space-y-1 text-sm text-gray-600">
                           <li>• Grid response time: 12 minutes (vs 2-3 min target)</li>
@@ -219,7 +219,7 @@ export function CaseStudyEcoEnergy() {
                         </ul>
                       </div>
                       
-                      <div className="border-l-2 border-red-400 pl-4">
+                      <div className="bg-gray-50/70 rounded-lg p-5 border border-navy/5">
                         <h4 className="font-semibold text-navy mb-2">Scalability Barriers</h4>
                         <ul className="space-y-1 text-sm text-gray-600">
                           <li>• Infrastructure unable to support planned 3x capacity growth</li>
@@ -250,7 +250,7 @@ export function CaseStudyEcoEnergy() {
                 
                 <div className="space-y-8">
                   {/* Phase 1 */}
-                  <div className="border-l-4 border-green-600 pl-6">
+                  <div className="bg-white rounded-lg p-5 sm:p-6 border border-navy/10">
                     <h3 className="text-2xl font-serif text-navy mb-4">Phase 1: Grid Assessment & Strategy (Weeks 1-8)</h3>
                     <p className="text-gray-700 mb-4">
                       BrightPath deployed renewable energy engineers, grid architects, and data scientists to conduct comprehensive analysis:
@@ -301,7 +301,7 @@ export function CaseStudyEcoEnergy() {
                   </div>
 
                   {/* Phase 2 */}
-                  <div className="border-l-4 border-green-600 pl-6">
+                  <div className="bg-white rounded-lg p-5 sm:p-6 border border-navy/10">
                     <h3 className="text-2xl font-serif text-navy mb-4">Phase 2: Technology Implementation (Months 3-10)</h3>
                     
                     <div className="space-y-4">
@@ -341,7 +341,7 @@ export function CaseStudyEcoEnergy() {
                   </div>
 
                   {/* Phase 3 */}
-                  <div className="border-l-4 border-green-600 pl-6">
+                  <div className="bg-white rounded-lg p-5 sm:p-6 border border-navy/10">
                     <h3 className="text-2xl font-serif text-navy mb-4">Phase 3: Pilot & Rollout (Months 11-14)</h3>
                     
                     <div className="space-y-3">
@@ -363,7 +363,7 @@ export function CaseStudyEcoEnergy() {
                   </div>
 
                   {/* Phase 4 */}
-                  <div className="border-l-4 border-green-600 pl-6">
+                  <div className="bg-white rounded-lg p-5 sm:p-6 border border-navy/10">
                     <h3 className="text-2xl font-serif text-navy mb-4">Phase 4: Optimization & Capability Building (Months 15-16+)</h3>
                     <p className="text-gray-700 mb-4">
                       Performance optimization through fine-tuning of AI algorithms, battery storage optimization for seasonal patterns, demand response program expansion, and comprehensive team development including certification of 45 engineers in smart grid technologies.
@@ -468,19 +468,19 @@ export function CaseStudyEcoEnergy() {
               <section className="mb-12">
                 <h2 className="text-3xl font-serif text-navy mb-6">Key Insights</h2>
                 <div className="grid md:grid-cols-2 gap-6">
-                  <div className="border-l-2 border-green-600 pl-4">
+                  <div className="bg-white rounded-lg p-4 border border-navy/10">
                     <h4 className="font-semibold text-navy mb-2">AI-Powered Forecasting</h4>
                     <p className="text-sm text-gray-600">Weather and consumption prediction enabled proactive grid management, reducing waste by 67%.</p>
                   </div>
-                  <div className="border-l-2 border-green-600 pl-4">
+                  <div className="bg-white rounded-lg p-4 border border-navy/10">
                     <h4 className="font-semibold text-navy mb-2">Battery Storage Integration</h4>
                     <p className="text-sm text-gray-600">Strategic deployment of 180 MW storage turned intermittency from liability to competitive advantage.</p>
                   </div>
-                  <div className="border-l-2 border-green-600 pl-4">
+                  <div className="bg-white rounded-lg p-4 border border-navy/10">
                     <h4 className="font-semibold text-navy mb-2">Customer Engagement</h4>
                     <p className="text-sm text-gray-600">Demand response programs created virtual capacity equivalent to new power plants at fraction of cost.</p>
                   </div>
-                  <div className="border-l-2 border-green-600 pl-4">
+                  <div className="bg-white rounded-lg p-4 border border-navy/10">
                     <h4 className="font-semibold text-navy mb-2">Scalable Architecture</h4>
                     <p className="text-sm text-gray-600">Infrastructure designed to support 5,000 MW capacity without fundamental redesign.</p>
                   </div>

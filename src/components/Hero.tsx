@@ -10,7 +10,7 @@ export function Hero() {
     <>
     <section
       id="hero"
-      className="relative min-h-screen w-full overflow-hidden flex items-center justify-center bg-navy py-20 sm:py-24 md:py-32"
+      className="relative min-h-[100svh] w-full overflow-hidden flex items-center justify-center bg-navy pt-24 pb-16 sm:py-28 md:py-32"
     >
       {/* Background Image - GPU Accelerated */}
       <div className="absolute inset-0 z-0 will-change-transform">
@@ -25,42 +25,26 @@ export function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative z-20 max-w-6xl mx-auto px-4 sm:px-6 md:px-8 text-center">
-        <div className="flex items-center justify-center gap-4 mb-8 animate-fade-in">
-          <span className="h-[1px] w-12 bg-gold/60" />
-          <span className="text-gold font-medium tracking-[0.3em] uppercase text-xs md:text-sm">
-            Strategic Consulting & Innovation
-          </span>
-          <span className="h-[1px] w-12 bg-gold/60" />
-        </div>
+      <div className="relative z-20 max-w-5xl mx-auto px-4 sm:px-6 md:px-8 text-center w-full">
+        <p className="text-gold font-medium tracking-[0.2em] uppercase text-xs mb-6 sm:mb-8 animate-fade-in">
+          Strategic Consulting & Innovation
+        </p>
 
-        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-serif font-bold text-white mb-6 md:mb-8 leading-[1.1] tracking-tight px-4">
-          Strategic Vision for <br />
-          <span className="italic font-light text-white/90 relative inline-block">
+        <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-serif font-bold text-white mb-5 sm:mb-6 md:mb-8 leading-[1.12] tracking-tight">
+          Strategic Vision for <br className="hidden sm:block" />
+          <span className="italic font-light text-white/90">
             Tomorrow's Leaders
-            <svg
-              className="absolute -bottom-2 left-0 w-full h-3 text-gold"
-              viewBox="0 0 100 10"
-              preserveAspectRatio="none"
-            >
-              <path
-                d="M0 5 Q 50 10 100 5"
-                stroke="currentColor"
-                strokeWidth="2"
-                fill="none"
-              />
-            </svg>
           </span>
         </h1>
 
-        <p className="text-base sm:text-lg md:text-xl text-white/80 max-w-2xl mx-auto mb-8 md:mb-12 font-light leading-relaxed px-4">
+        <p className="text-sm sm:text-lg md:text-xl text-white/80 max-w-2xl mx-auto mb-8 md:mb-12 font-light leading-relaxed px-2 sm:px-4">
           Partnering with visionary organizations to architect growth, drive transformation, and unlock new possibilities in an evolving marketplace.
         </p>
 
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 md:gap-6 px-4">
+        <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4 px-2 sm:px-4 max-w-sm sm:max-w-none mx-auto">
           <a
             href="#services"
-            className="group inline-flex items-center gap-3 px-8 py-4 bg-gold text-navy font-semibold hover:bg-white hover:text-navy transition-all duration-300 rounded-sm shadow-lg shadow-gold/20 hover:shadow-white/20"
+            className="group inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-gold text-navy font-semibold hover:bg-white transition-colors duration-200 rounded-sm text-sm sm:text-base"
           >
             <span className="font-medium tracking-wide">
               Discover Our Expertise
@@ -74,19 +58,16 @@ export function Hero() {
               e.preventDefault()
               setIsModalOpen(true)
             }}
-            className="group inline-flex items-center gap-3 px-8 py-4 bg-white/10 backdrop-blur-sm border border-white/30 text-white hover:bg-white/20 hover:border-white/50 transition-all duration-300 rounded-sm cursor-pointer"
+            className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-white/10 backdrop-blur-sm border border-white/25 text-white hover:bg-white/20 transition-colors duration-200 rounded-sm cursor-pointer text-sm sm:text-base"
           >
             <span className="font-medium tracking-wide">Start a Conversation</span>
           </a>
         </div>
       </div>
 
-      {/* Scroll Indicator - Hidden on mobile, shown on large screens */}
-      <div className="hidden lg:flex absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex-col items-center gap-4">
-        <span className="text-white/40 text-[10px] uppercase tracking-[0.2em] rotate-90 origin-center translate-y-8">
-          Scroll
-        </span>
-        <div className="w-[1px] h-16 bg-white/10 overflow-hidden mt-8">
+      {/* Subtle Scroll Indicator */}
+      <div className="hidden lg:flex absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex-col items-center">
+        <div className="w-px h-12 bg-white/20 overflow-hidden">
           <div className="w-full h-1/2 bg-gold animate-pulse" />
         </div>
       </div>

@@ -51,12 +51,10 @@ function ServiceCard({
 }) {
   return (
     <div
-      className={`flex flex-col ${service.align === 'right' ? 'md:flex-row-reverse' : 'md:flex-row'} gap-12 md:gap-24 items-center relative`}
+      className={`flex flex-col ${service.align === 'right' ? 'lg:flex-row-reverse' : 'lg:flex-row'} gap-8 sm:gap-10 lg:gap-16 items-center`}
     >
-      <div className="absolute left-1/2 top-0 bottom-0 w-px bg-navy/5 hidden md:block -z-10" />
-
-      <div className="w-full md:w-3/5 group">
-        <div className="relative aspect-[4/3] overflow-hidden rounded-lg shadow-xl will-change-transform">
+      <div className="w-full lg:w-3/5 group">
+        <div className="relative aspect-[4/3] overflow-hidden rounded-lg shadow-sm border border-navy/5 will-change-transform">
           <img
             src={service.image}
             alt={service.title}
@@ -64,26 +62,13 @@ function ServiceCard({
             loading="lazy"
             decoding="async"
           />
-
-          <div
-            className={`absolute ${service.align === 'left' ? '-right-8' : '-left-8'} top-12 z-20 hidden md:block`}
-          >
-            <div className="bg-white p-6 shadow-xl border border-navy/5 max-w-[200px] rounded">
-              <span className="text-4xl font-serif text-gold/40 font-bold block mb-2">
-                0{index + 1}
-              </span>
-              <span className="text-xs uppercase tracking-widest text-navy font-bold">
-                Key Service
-              </span>
-            </div>
-          </div>
         </div>
       </div>
 
-      <div className="w-full md:w-2/5">
-        <div className="flex items-baseline gap-4 mb-6 border-b border-navy/10 pb-6">
-          <span className="text-4xl sm:text-5xl font-serif text-gold/40 md:hidden">
-            0{index + 1}
+      <div className="w-full lg:w-2/5">
+        <div className="mb-5 sm:mb-6 border-b border-navy/10 pb-4 sm:pb-5">
+          <span className="text-gold font-medium tracking-[0.2em] uppercase text-xs block mb-2">
+            0{index + 1} / Service
           </span>
           <h3 className="text-2xl sm:text-3xl md:text-4xl font-serif text-navy">
             {service.title}
@@ -95,12 +80,9 @@ function ServiceCard({
         </p>
 
         {service.quote && (
-          <blockquote className="border-l-2 border-gold pl-4 sm:pl-6 py-2 mb-6 md:mb-8 my-6 md:my-8 bg-gold/5 p-4 sm:p-6 rounded">
-            <p className="font-serif italic text-lg sm:text-xl text-navy leading-relaxed relative">
-              <span className="absolute -top-4 -left-2 text-4xl text-gold/30">
-                "
-              </span>
-              {service.quote}
+          <blockquote className="mb-6 md:mb-8 bg-warm-white p-5 rounded-lg border border-navy/10">
+            <p className="font-serif italic text-base sm:text-lg text-navy leading-relaxed">
+              "{service.quote}"
             </p>
           </blockquote>
         )}
@@ -108,12 +90,12 @@ function ServiceCard({
         <button
           type="button"
           onClick={() => onLearnMore(service.title)}
-          className="inline-flex items-center text-navy font-medium hover:text-gold transition-colors duration-200 group text-lg cursor-pointer bg-transparent border-0 p-0"
+          className="inline-flex items-center text-left text-navy font-medium hover:text-gold transition-colors duration-200 group text-base cursor-pointer bg-transparent border-0 p-0"
         >
-          <span className="border-b border-navy/20 group-hover:border-gold pb-1 transition-colors duration-200">
+          <span className="border-b border-navy/20 group-hover:border-gold pb-0.5 transition-colors duration-200">
             Learn more about {service.title}
           </span>
-          <ArrowUpRight className="ml-2 w-5 h-5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200" />
+          <ArrowUpRight className="ml-1.5 w-4 h-4 flex-shrink-0 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200" />
         </button>
       </div>
     </div>
@@ -139,35 +121,17 @@ export function Services() {
         className="py-16 sm:py-24 md:py-32 bg-white overflow-hidden relative"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 relative z-10">
-          <div className="mb-24 md:mb-40 max-w-4xl">
-            <div className="flex items-center gap-4 mb-6">
-              <span className="h-px w-8 bg-gold" />
-              <span className="text-gold font-medium tracking-widest uppercase text-sm">
-                Our Expertise
-              </span>
-            </div>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-serif text-navy leading-[1.1]">
+          <div className="mb-14 sm:mb-20 lg:mb-24 max-w-3xl">
+            <span className="text-gold font-medium tracking-[0.2em] uppercase text-xs block mb-4">
+              Our Expertise
+            </span>
+            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif text-navy leading-[1.15]">
               Crafting the architecture of{' '}
-              <span className="italic text-green-600 relative inline-block">
-                sustainable growth
-                <svg
-                  className="absolute -bottom-2 left-0 w-full h-2 text-green-600/30"
-                  viewBox="0 0 100 10"
-                  preserveAspectRatio="none"
-                >
-                  <path
-                    d="M0 5 Q 50 10 100 5"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    fill="none"
-                  />
-                </svg>
-              </span>
-              .
+              <span className="italic text-green-600">sustainable growth</span>.
             </h2>
           </div>
 
-          <div className="space-y-32 md:space-y-48">
+          <div className="space-y-16 sm:space-y-24 lg:space-y-28">
             {services.map((service, index) => (
               <ServiceCard
                 key={service.id}

@@ -309,7 +309,7 @@ export function ArticleDigitalEthics() {
                   </div>
                 </div>
 
-                <div className="bg-green-50 border-l-4 border-green-600 p-8 my-8">
+                <div className="bg-green-50 border border-green-200 rounded-lg p-6 sm:p-8 my-8">
                   <p className="text-xl text-gray-800 font-medium leading-relaxed mb-4">
                     <strong>Results:</strong>
                   </p>
@@ -377,7 +377,7 @@ export function ArticleDigitalEthics() {
                   </div>
                 </div>
 
-                <div className="bg-gold/10 border-l-4 border-gold p-8 my-8">
+                <div className="bg-gold/10 border border-gold/20 rounded-lg p-6 sm:p-8 my-8">
                   <p className="text-xl text-gray-800 font-medium leading-relaxed mb-4">
                     <strong>Results:</strong>
                   </p>
@@ -455,7 +455,7 @@ export function ArticleDigitalEthics() {
                   </div>
                 </div>
 
-                <div className="bg-navy/5 border-l-4 border-navy p-8 my-8">
+                <div className="bg-navy/5 border border-navy/10 rounded-lg p-6 sm:p-8 my-8">
                   <p className="text-xl text-gray-800 font-medium leading-relaxed mb-4">
                     <strong>Results:</strong>
                   </p>
@@ -554,7 +554,7 @@ export function ArticleDigitalEthics() {
                   <strong>The reaction:</strong> Wall Street panicked. Engagement metrics would crater. Daily active users would plummet. Revenue would collapse.
                 </p>
 
-                <div className="bg-gold/10 border-l-4 border-gold p-8 my-8">
+                <div className="bg-gold/10 border border-gold/20 rounded-lg p-6 sm:p-8 my-8">
                   <p className="text-xl text-gray-800 font-medium leading-relaxed mb-4">
                     <strong>What actually happened:</strong>
                   </p>

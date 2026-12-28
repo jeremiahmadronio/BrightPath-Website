@@ -119,7 +119,7 @@ export function FinTechCaseStudyModal({ isOpen, onClose }: FinTechCaseStudyModal
                   BrightPath Consulting partnered with FinTech Innovations to architect and implement a world-class cloud-native infrastructure capable of serving billions of transactions while maintaining exceptional reliability and performance. The 18-month transformation delivered extraordinary results: 300% user growth, 99.99% system uptime, 85% reduction in infrastructure costs, and the technical foundation to scale to 500 million users without fundamental architecture changes.
                 </p>
                 
-                <div className="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg">
+                <div className="bg-blue-50 border border-blue-200 p-6 rounded-lg">
                   <h3 className="text-lg font-semibold text-navy mb-3">Key Results</h3>
                   <ul className="space-y-2">
                     <li className="text-gray-700 flex items-start">
@@ -219,7 +219,7 @@ export function FinTechCaseStudyModal({ isOpen, onClose }: FinTechCaseStudyModal
                   </p>
                   
                   <div className="grid md:grid-cols-2 gap-6">
-                    <div className="border-l-2 border-red-400 pl-4">
+                    <div className="bg-gray-50/70 rounded-lg p-5 border border-navy/5">
                       <h4 className="font-semibold text-navy mb-2">Technical Debt</h4>
                       <ul className="space-y-1 text-sm text-gray-600">
                         <li>• Monolithic application making deployments risky</li>
@@ -229,7 +229,7 @@ export function FinTechCaseStudyModal({ isOpen, onClose }: FinTechCaseStudyModal
                       </ul>
                     </div>
                     
-                    <div className="border-l-2 border-red-400 pl-4">
+                    <div className="bg-gray-50/70 rounded-lg p-5 border border-navy/5">
                       <h4 className="font-semibold text-navy mb-2">Performance Issues</h4>
                       <ul className="space-y-1 text-sm text-gray-600">
                         <li>• Transaction processing: 12 seconds (vs 2s standard)</li>
@@ -239,7 +239,7 @@ export function FinTechCaseStudyModal({ isOpen, onClose }: FinTechCaseStudyModal
                       </ul>
                     </div>
                     
-                    <div className="border-l-2 border-red-400 pl-4">
+                    <div className="bg-gray-50/70 rounded-lg p-5 border border-navy/5">
                       <h4 className="font-semibold text-navy mb-2">Reliability Problems</h4>
                       <ul className="space-y-1 text-sm text-gray-600">
                         <li>• Uptime: 97.2% (8+ hours downtime monthly)</li>
@@ -249,7 +249,7 @@ export function FinTechCaseStudyModal({ isOpen, onClose }: FinTechCaseStudyModal
                       </ul>
                     </div>
                     
-                    <div className="border-l-2 border-red-400 pl-4">
+                    <div className="bg-gray-50/70 rounded-lg p-5 border border-navy/5">
                       <h4 className="font-semibold text-navy mb-2">Business Impact</h4>
                       <ul className="space-y-1 text-sm text-gray-600">
                         <li>• NPS declining: 68 → 52</li>
@@ -279,7 +279,7 @@ export function FinTechCaseStudyModal({ isOpen, onClose }: FinTechCaseStudyModal
               
               <div className="space-y-8">
                 {/* Phase 1 */}
-                <div className="border-l-4 border-blue-600 pl-6">
+                <div className="bg-white rounded-lg p-5 sm:p-6 border border-navy/10">
                   <h3 className="text-2xl font-serif text-navy mb-4">Phase 1: Infrastructure Assessment (Months 1-3)</h3>
                   <p className="text-gray-700 mb-4">
                     BrightPath deployed cloud architects and platform engineers to conduct comprehensive analysis:
@@ -324,7 +324,7 @@ export function FinTechCaseStudyModal({ isOpen, onClose }: FinTechCaseStudyModal
                 </div>
 
                 {/* Phase 2 */}
-                <div className="border-l-4 border-blue-600 pl-6">
+                <div className="bg-white rounded-lg p-5 sm:p-6 border border-navy/10">
                   <h3 className="text-2xl font-serif text-navy mb-4">Phase 2: Platform Build (Months 4-9)</h3>
                   
                   <div className="space-y-4">
@@ -371,7 +371,7 @@ export function FinTechCaseStudyModal({ isOpen, onClose }: FinTechCaseStudyModal
                 </div>
 
                 {/* Phase 3 */}
-                <div className="border-l-4 border-blue-600 pl-6">
+                <div className="bg-white rounded-lg p-5 sm:p-6 border border-navy/10">
                   <h3 className="text-2xl font-serif text-navy mb-4">Phase 3: Migration (Months 10-15)</h3>
                   
                   <p className="text-gray-700 text-sm mb-4">
@@ -395,7 +395,7 @@ export function FinTechCaseStudyModal({ isOpen, onClose }: FinTechCaseStudyModal
                 </div>
 
                 {/* Phase 4 */}
-                <div className="border-l-4 border-blue-600 pl-6">
+                <div className="bg-white rounded-lg p-5 sm:p-6 border border-navy/10">
                   <h3 className="text-2xl font-serif text-navy mb-4">Phase 4: Optimization (Months 16-18)</h3>
                   <p className="text-gray-700 mb-4">
                     Performance tuning, cost optimization, and capability building. Training programs for cloud certification, Kubernetes, SRE practices, and DevOps culture transformation.
@@ -500,19 +500,19 @@ export function FinTechCaseStudyModal({ isOpen, onClose }: FinTechCaseStudyModal
             <section className="mb-12">
               <h2 className="text-3xl font-serif text-navy mb-6">Key Insights</h2>
               <div className="grid md:grid-cols-2 gap-6">
-                <div className="border-l-2 border-blue-600 pl-4">
+                <div className="bg-white rounded-lg p-4 border border-navy/10">
                   <h4 className="font-semibold text-navy mb-2">Cloud-Native Architecture</h4>
                   <p className="text-sm text-gray-600">Designed for cloud from ground up, unlocking auto-scaling and multi-region deployment.</p>
                 </div>
-                <div className="border-l-2 border-blue-600 pl-4">
+                <div className="bg-white rounded-lg p-4 border border-navy/10">
                   <h4 className="font-semibold text-navy mb-2">Phased Migration</h4>
                   <p className="text-sm text-gray-600">Strangler fig approach minimized risk through continuous validation at each stage.</p>
                 </div>
-                <div className="border-l-2 border-blue-600 pl-4">
+                <div className="bg-white rounded-lg p-4 border border-navy/10">
                   <h4 className="font-semibold text-navy mb-2">Observability First</h4>
                   <p className="text-sm text-gray-600">Built-in monitoring and tracing enabled rapid issue detection and resolution.</p>
                 </div>
-                <div className="border-l-2 border-blue-600 pl-4">
+                <div className="bg-white rounded-lg p-4 border border-navy/10">
                   <h4 className="font-semibold text-navy mb-2">Culture Transformation</h4>
                   <p className="text-sm text-gray-600">DevOps practices and SRE principles embedded through training and capability building.</p>
                 </div>

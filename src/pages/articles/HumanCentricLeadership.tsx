@@ -169,7 +169,7 @@ export function ArticleHumanCentricLeadership() {
                 <p className="text-xl text-gray-700 leading-relaxed mb-4">
                   Another client—a high-growth SaaS company—faced catastrophic turnover. Exit interviews revealed a pattern:
                 </p>
-                <div className="bg-gray-50 border-l-4 border-navy/20 p-6 my-8 space-y-4">
+                <div className="bg-gray-50 border border-navy/10 rounded-lg p-6 my-8 space-y-4">
                   <p className="text-lg text-gray-700 italic">"I don't feel seen as a person, just a resource to be optimized."</p>
                   <p className="text-lg text-gray-700 italic">"Every conversation is about metrics and targets, never about growth or purpose."</p>
                   <p className="text-lg text-gray-700 italic">"My manager can tell you my utilization rate but has no idea what motivates me."</p>
@@ -237,7 +237,7 @@ export function ArticleHumanCentricLeadership() {
                 <p className="text-xl text-gray-700 leading-relaxed mb-4">
                   Companies with high empathy leadership (measured by validated assessment instruments):
                 </p>
-                <div className="bg-green-50 border-l-4 border-green-600 p-8 my-8">
+                <div className="bg-green-50 border border-green-200 rounded-lg p-6 sm:p-8 my-8">
                   <ul className="text-lg text-gray-800 leading-relaxed space-y-3">
                     <li><strong>2.3x</strong> more likely to develop breakthrough innovations</li>
                     <li><strong>60%</strong> higher R&D productivity (innovations per dollar invested)</li>
@@ -253,7 +253,7 @@ export function ArticleHumanCentricLeadership() {
                 <p className="text-xl text-gray-700 leading-relaxed mb-4">
                   Companies with empathetic leaders:
                 </p>
-                <div className="bg-gold/10 border-l-4 border-gold p-8 my-8">
+                <div className="bg-gold/10 border border-gold/20 rounded-lg p-6 sm:p-8 my-8">
                   <ul className="text-lg text-gray-800 leading-relaxed space-y-3">
                     <li><strong>40-50%</strong> lower voluntary turnover</li>
                     <li><strong>34%</strong> higher employee engagement scores</li>
@@ -269,7 +269,7 @@ export function ArticleHumanCentricLeadership() {
                 <p className="text-xl text-gray-700 leading-relaxed mb-4">
                   Companies in top quartile for empathetic leadership (multi-year analysis across industries):
                 </p>
-                <div className="bg-navy/5 border-l-4 border-navy p-8 my-8">
+                <div className="bg-navy/5 border border-navy/10 rounded-lg p-6 sm:p-8 my-8">
                   <ul className="text-lg text-gray-800 leading-relaxed space-y-3">
                     <li><strong>21%</strong> higher profitability</li>
                     <li><strong>17%</strong> higher productivity per employee</li>
@@ -381,7 +381,7 @@ export function ArticleHumanCentricLeadership() {
                 <p className="text-xl text-gray-700 leading-relaxed mb-4">
                   Maria took a different approach. In an all-hands meeting, she said:
                 </p>
-                <div className="bg-navy/5 border-l-4 border-navy p-6 my-8">
+                <div className="bg-navy/5 border border-navy/10 rounded-lg p-6 my-8">
                   <p className="text-lg text-gray-700 italic">
                     "I want to be honest with you. Our market is changing faster than we anticipated. Some of our assumptions about the next 18 months were wrong. I don't have all the answers about how we navigate this. What I do have is confidence in this team, commitment to figuring it out together, and transparency about what I know and what I don't know. Here's what we're seeing... here's what we're uncertain about... here's how we're going to make decisions in ambiguity... and here's what I need from all of you."
                   </p>
@@ -537,7 +537,7 @@ export function ArticleHumanCentricLeadership() {
                 <p className="text-xl text-gray-700 leading-relaxed mb-4">
                   James' human-centric approach:
                 </p>
-                <div className="bg-navy/5 border-l-4 border-navy p-6 my-8">
+                <div className="bg-navy/5 border border-navy/10 rounded-lg p-6 my-8">
                   <p className="text-lg text-gray-700 italic">
                     "Sarah, I need to have a difficult conversation with you because I care about you and this team. You're exceptionally talented—your technical skills are among the best I've seen. And I'm observing behavior patterns that concern me. In the last three meetings, you've interrupted colleagues, dismissed their ideas without consideration, and created an environment where people are hesitant to speak up. This isn't who I know you to be, and it's impacting the team. I want to understand what's happening for you and how we can address this together. But I also need to be clear: this behavior has to change. Tell me what's going on."
                   </p>

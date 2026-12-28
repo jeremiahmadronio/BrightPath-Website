@@ -60,34 +60,19 @@ export function Insights() {
         className="py-16 sm:py-24 md:py-32 bg-white border-t border-navy/5 relative"
       >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
-        <div className="flex flex-col md:flex-row md:justify-between md:items-end mb-16 gap-6">
-          <div>
-            <div className="flex items-center gap-4 mb-4">
-              <span className="h-px w-8 bg-gold" />
-              <span className="text-gold font-medium tracking-widest uppercase text-sm">
-                Insights
-              </span>
-            </div>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif text-navy">
-              The Editorial
-            </h2>
-          </div>
-
-          <a
-            href="#"
-            className="hidden md:flex items-center text-navy font-medium hover:text-gold transition-colors duration-200 group"
-          >
-            <span className="border-b border-navy/20 group-hover:border-gold pb-1 transition-colors duration-200">
-              Read all articles
-            </span>
-            <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform duration-200" />
-          </a>
+        <div className="mb-12 sm:mb-16">
+          <span className="text-gold font-medium tracking-[0.2em] uppercase text-xs block mb-3">
+            Insights
+          </span>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif text-navy">
+            The Editorial
+          </h2>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
           {/* Featured Article */}
           <div className="lg:col-span-8 group">
-            <div className="relative aspect-[16/9] overflow-hidden mb-8 rounded-sm shadow-lg will-change-transform cursor-pointer">
+            <div className="relative aspect-[16/9] overflow-hidden mb-6 sm:mb-8 rounded-sm shadow-lg will-change-transform cursor-pointer">
               <div className="absolute inset-0 bg-navy/20 group-hover:bg-transparent transition-colors duration-500 z-10 pointer-events-none" />
               <img
                 src={articles[0].image}
@@ -96,8 +81,8 @@ export function Insights() {
                 loading="lazy"
                 decoding="async"
               />
-              <div className="absolute top-6 left-6 z-20">
-                <span className="inline-block px-4 py-2 bg-white/95 backdrop-blur-sm text-navy text-xs font-bold tracking-widest uppercase shadow-sm">
+              <div className="absolute top-4 left-4 sm:top-6 sm:left-6 z-20">
+                <span className="inline-block px-3 py-1.5 sm:px-4 sm:py-2 bg-white/95 backdrop-blur-sm text-navy text-[10px] sm:text-xs font-bold tracking-widest uppercase shadow-sm">
                   {articles[0].category}
                 </span>
               </div>
@@ -110,7 +95,7 @@ export function Insights() {
               <p className="text-base sm:text-lg md:text-xl text-gray-600 mb-4 md:mb-6 max-w-2xl leading-relaxed">
                 {articles[0].excerpt}
               </p>
-              <div className="flex items-center text-sm text-gray-500 gap-6 border-t border-navy/5 pt-6 mb-6">
+              <div className="flex flex-wrap items-center text-xs sm:text-sm text-gray-500 gap-4 sm:gap-6 border-t border-navy/5 pt-5 sm:pt-6 mb-6">
                 <span className="flex items-center gap-2">
                   <Calendar className="w-4 h-4" /> {articles[0].date}
                 </span>
@@ -120,7 +105,7 @@ export function Insights() {
               </div>
               <Link
                 to={articles[0].url}
-                className="inline-flex items-center gap-2 bg-navy hover:bg-navy/90 text-white px-6 py-3 rounded-sm transition-all duration-200 transform hover:scale-105 font-medium"
+                className="inline-flex items-center justify-center gap-2 w-full sm:w-auto bg-navy hover:bg-navy/90 text-white px-6 py-3 rounded-sm transition-colors duration-200 font-medium"
               >
                 View Article
                 <ArrowRight className="w-4 h-4" />
@@ -129,14 +114,14 @@ export function Insights() {
           </div>
 
           {/* Side Articles */}
-          <div className="lg:col-span-4 flex flex-col gap-12 border-l border-navy/5 pl-0 lg:pl-12">
+          <div className="lg:col-span-4 flex flex-col gap-8 sm:gap-10 lg:gap-12 border-t lg:border-t-0 lg:border-l border-navy/5 pt-10 lg:pt-0 pl-0 lg:pl-12">
             {articles.slice(1).map((article) => (
               <div
                 key={article.id}
                 className="group flex flex-col"
               >
-                <div className="flex gap-6 items-start mb-4">
-                  <div className="w-24 h-24 flex-shrink-0 overflow-hidden rounded-sm will-change-transform">
+                <div className="flex gap-4 sm:gap-6 items-start mb-3 sm:mb-4">
+                  <div className="w-20 h-20 sm:w-24 sm:h-24 flex-shrink-0 overflow-hidden rounded-sm will-change-transform">
                     <img
                       src={article.image}
                       alt={article.title}
@@ -145,14 +130,14 @@ export function Insights() {
                       decoding="async"
                     />
                   </div>
-                  <div className="flex-1">
-                    <span className="text-gold text-[10px] font-bold tracking-widest uppercase mb-2 block">
+                  <div className="flex-1 min-w-0">
+                    <span className="text-gold text-[10px] font-bold tracking-widest uppercase mb-1.5 sm:mb-2 block">
                       {article.category}
                     </span>
-                    <h4 className="text-xl font-serif text-navy mb-2 leading-tight">
+                    <h4 className="text-lg sm:text-xl font-serif text-navy mb-2 leading-tight">
                       {article.title}
                     </h4>
-                    <div className="flex items-center text-xs text-gray-500 gap-3">
+                    <div className="flex flex-wrap items-center text-xs text-gray-500 gap-x-3 gap-y-1">
                       <span>{article.date}</span>
                       <span className="flex items-center">
                         <Clock className="w-3 h-3 mr-1" /> {article.readTime}
@@ -173,7 +158,7 @@ export function Insights() {
             ))}
 
             <div className="mt-auto pt-8 border-t border-navy/5">
-              <h4 className="font-serif text-xl text-navy mb-4">
+              <h4 className="font-serif text-xl text-navy mb-3 sm:mb-4">
                 Subscribe to our newsletter
               </h4>
               <p className="text-gray-600 mb-4 text-sm">
@@ -181,7 +166,7 @@ export function Insights() {
               </p>
               <button
                 onClick={() => setIsNewsletterModalOpen(true)}
-                className="w-full bg-navy hover:bg-navy/90 text-white py-3 rounded-sm font-medium transition-all duration-200 transform hover:scale-[1.02]"
+                className="w-full bg-navy hover:bg-navy/90 text-white py-3 rounded-sm font-medium transition-colors duration-200"
               >
                 Subscribe Now
               </button>

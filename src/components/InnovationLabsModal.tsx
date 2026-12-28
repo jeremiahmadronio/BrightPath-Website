@@ -180,7 +180,7 @@ export function InnovationLabsModal({ isOpen, onClose }: InnovationLabsModalProp
             <div className="mb-12">
               <h3 className="text-2xl font-serif text-navy mb-6">The 90-Day Innovation Sprint</h3>
               <div className="space-y-6">
-                <div className="border-l-2 border-gold pl-6 py-2">
+                <div className="bg-gray-50/70 border border-navy/10 rounded-lg p-5">
                   <h4 className="text-lg font-semibold text-navy mb-2">Weeks 1-2: Discover</h4>
                   <p className="text-gray-700 mb-2">
                     Customer interviews, market research, pain point identification, and opportunity sizing.
@@ -190,7 +190,7 @@ export function InnovationLabsModal({ isOpen, onClose }: InnovationLabsModalProp
                   </p>
                 </div>
 
-                <div className="border-l-2 border-gold pl-6 py-2">
+                <div className="bg-gray-50/70 border border-navy/10 rounded-lg p-5">
                   <h4 className="text-lg font-semibold text-navy mb-2">Weeks 3-5: Define</h4>
                   <p className="text-gray-700 mb-2">
                     Solution ideation, concept testing, business model design, and feasibility analysis.
@@ -200,7 +200,7 @@ export function InnovationLabsModal({ isOpen, onClose }: InnovationLabsModalProp
                   </p>
                 </div>
 
-                <div className="border-l-2 border-gold pl-6 py-2">
+                <div className="bg-gray-50/70 border border-navy/10 rounded-lg p-5">
                   <h4 className="text-lg font-semibold text-navy mb-2">Weeks 6-10: Develop</h4>
                   <p className="text-gray-700 mb-2">
                     MVP build, prototype testing, user feedback, and iteration cycles.
@@ -210,7 +210,7 @@ export function InnovationLabsModal({ isOpen, onClose }: InnovationLabsModalProp
                   </p>
                 </div>
 
-                <div className="border-l-2 border-gold pl-6 py-2">
+                <div className="bg-gray-50/70 border border-navy/10 rounded-lg p-5">
                   <h4 className="text-lg font-semibold text-navy mb-2">Weeks 11-12: Deploy</h4>
                   <p className="text-gray-700 mb-2">
                     Pilot launch, performance tracking, scaling plan, and commercialization roadmap.

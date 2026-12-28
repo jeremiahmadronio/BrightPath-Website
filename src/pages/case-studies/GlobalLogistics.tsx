@@ -91,7 +91,7 @@ export function CaseStudyGlobalLogistics() {
                     BrightPath Consulting partnered with Global Logistics Corp to redesign their end-to-end supply chain operations, implement advanced technology solutions, and build organizational capabilities for sustained excellence. The 14-month engagement delivered remarkable results: 45% improvement in operational efficiency, $12M in annual cost reductions, and a 34% increase in customer satisfaction scores.
                   </p>
                   
-                  <div className="bg-gold/10 border-l-4 border-gold p-6 rounded-r-lg">
+                  <div className="bg-gold/10 border border-gold/20 p-6 rounded-lg">
                     <h3 className="text-lg font-semibold text-navy mb-3">Key Results</h3>
                     <ul className="space-y-2">
                       <li className="text-gray-700 flex items-start">
@@ -177,7 +177,7 @@ export function CaseStudyGlobalLogistics() {
                     </p>
                     
                     <div className="grid md:grid-cols-2 gap-6">
-                      <div className="border-l-2 border-red-400 pl-4">
+                      <div className="bg-gray-50/70 rounded-lg p-5 border border-navy/5">
                         <h4 className="font-semibold text-navy mb-2">Fragmented Technology</h4>
                         <ul className="space-y-1 text-sm text-gray-600">
                           <li>• 7 disparate systems requiring manual data entry</li>
@@ -187,7 +187,7 @@ export function CaseStudyGlobalLogistics() {
                         </ul>
                       </div>
                       
-                      <div className="border-l-2 border-red-400 pl-4">
+                      <div className="bg-gray-50/70 rounded-lg p-5 border border-navy/5">
                         <h4 className="font-semibold text-navy mb-2">Reactive Planning</h4>
                         <ul className="space-y-1 text-sm text-gray-600">
                           <li>• Manual day-of route planning</li>
@@ -197,7 +197,7 @@ export function CaseStudyGlobalLogistics() {
                         </ul>
                       </div>
                       
-                      <div className="border-l-2 border-red-400 pl-4">
+                      <div className="bg-gray-50/70 rounded-lg p-5 border border-navy/5">
                         <h4 className="font-semibold text-navy mb-2">Performance Gaps</h4>
                         <ul className="space-y-1 text-sm text-gray-600">
                           <li>• 87% on-time delivery (vs 95% benchmark)</li>
@@ -207,7 +207,7 @@ export function CaseStudyGlobalLogistics() {
                         </ul>
                       </div>
                       
-                      <div className="border-l-2 border-red-400 pl-4">
+                      <div className="bg-gray-50/70 rounded-lg p-5 border border-navy/5">
                         <h4 className="font-semibold text-navy mb-2">Financial Pressure</h4>
                         <ul className="space-y-1 text-sm text-gray-600">
                           <li>• Margins declined from 12% to 7%</li>
@@ -237,7 +237,7 @@ export function CaseStudyGlobalLogistics() {
                 
                 <div className="space-y-8">
                   {/* Phase 1 */}
-                  <div className="border-l-4 border-gold pl-6">
+                  <div className="bg-white rounded-lg p-5 sm:p-6 border border-navy/10">
                     <h3 className="text-2xl font-serif text-navy mb-4">Phase 1: Comprehensive Diagnostic (Weeks 1-6)</h3>
                     <p className="text-gray-700 mb-4">
                       BrightPath deployed a cross-functional team to conduct an in-depth analysis of Global Logistics Corp's operations:
@@ -288,7 +288,7 @@ export function CaseStudyGlobalLogistics() {
                   </div>
 
                   {/* Phase 2 */}
-                  <div className="border-l-4 border-gold pl-6">
+                  <div className="bg-white rounded-lg p-5 sm:p-6 border border-navy/10">
                     <h3 className="text-2xl font-serif text-navy mb-4">Phase 2: Solution Design (Weeks 7-16)</h3>
                     
                     <div className="space-y-6">
@@ -324,7 +324,7 @@ export function CaseStudyGlobalLogistics() {
                   </div>
 
                   {/* Phase 3 */}
-                  <div className="border-l-4 border-gold pl-6">
+                  <div className="bg-white rounded-lg p-5 sm:p-6 border border-navy/10">
                     <h3 className="text-2xl font-serif text-navy mb-4">Phase 3: Implementation (Months 5-12)</h3>
                     
                     <div className="space-y-3">
@@ -371,7 +371,7 @@ export function CaseStudyGlobalLogistics() {
                   </div>
 
                   {/* Phase 4 */}
-                  <div className="border-l-4 border-gold pl-6">
+                  <div className="bg-white rounded-lg p-5 sm:p-6 border border-navy/10">
                     <h3 className="text-2xl font-serif text-navy mb-4">Phase 4: Sustained Excellence (Months 13-14+)</h3>
                     <p className="text-gray-700 mb-4">
                       BrightPath worked to ensure Global Logistics Corp could sustain and build upon the transformation through comprehensive training, capability building, knowledge transfer, and establishment of a Continuous Improvement Office.
@@ -476,19 +476,19 @@ export function CaseStudyGlobalLogistics() {
               <section className="mb-12">
                 <h2 className="text-3xl font-serif text-navy mb-6">Key Insights</h2>
                 <div className="grid md:grid-cols-2 gap-6">
-                  <div className="border-l-2 border-gold pl-4">
+                  <div className="bg-white rounded-lg p-4 border border-navy/10">
                     <h4 className="font-semibold text-navy mb-2">Data-Driven Decisions</h4>
                     <p className="text-sm text-gray-600">Every recommendation grounded in rigorous analysis with clear ROI.</p>
                   </div>
-                  <div className="border-l-2 border-gold pl-4">
+                  <div className="bg-white rounded-lg p-4 border border-navy/10">
                     <h4 className="font-semibold text-navy mb-2">Balanced Approach</h4>
                     <p className="text-sm text-gray-600">Technology enabled transformation, but process and change management were equally critical.</p>
                   </div>
-                  <div className="border-l-2 border-gold pl-4">
+                  <div className="bg-white rounded-lg p-4 border border-navy/10">
                     <h4 className="font-semibold text-navy mb-2">Frontline Engagement</h4>
                     <p className="text-sm text-gray-600">Most valuable insights came from warehouse workers and drivers.</p>
                   </div>
-                  <div className="border-l-2 border-gold pl-4">
+                  <div className="bg-white rounded-lg p-4 border border-navy/10">
                     <h4 className="font-semibold text-navy mb-2">Phased Implementation</h4>
                     <p className="text-sm text-gray-600">Pilot sites validated concepts before full deployment, managing risk effectively.</p>
                   </div>

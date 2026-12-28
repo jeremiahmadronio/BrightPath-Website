@@ -160,7 +160,7 @@ export function ArticleSustainableInnovation() {
                   <li className="pl-2">Smart metering that transforms every customer into an active grid participant</li>
                 </ul>
 
-                <div className="bg-green-50 border-l-4 border-green-600 p-8 my-8">
+                <div className="bg-green-50 border border-green-200 rounded-lg p-6 sm:p-8 my-8">
                   <p className="text-xl text-gray-800 font-medium leading-relaxed">
                     The results tell the story: 2.5M tons of annual carbon offset, 92% grid efficiency (up from 74%), $22M in annual savings, and 250% capacity growth—all while improving reliability from 91% to 99.4%.
                   </p>
@@ -211,7 +211,7 @@ export function ArticleSustainableInnovation() {
                   <li className="pl-2">Created a unified technology platform that provided real-time visibility across the entire supply chain</li>
                 </ul>
 
-                <div className="bg-gold/10 border-l-4 border-gold p-8 my-8">
+                <div className="bg-gold/10 border border-gold/20 rounded-lg p-6 sm:p-8 my-8">
                   <p className="text-xl text-gray-800 leading-relaxed mb-4">
                     <strong>The financial impact was dramatic:</strong> $12M in annual cost reductions, 45% improvement in operational efficiency, 99.2% on-time delivery (up from 87%).
                   </p>
@@ -272,7 +272,7 @@ export function ArticleSustainableInnovation() {
                 </ul>
 
                 <h4 className="text-xl font-semibold text-navy mb-4 mt-8">The Payoff</h4>
-                <div className="bg-blue-50 border-l-4 border-blue-600 p-8 my-8">
+                <div className="bg-blue-50 border border-blue-200 rounded-lg p-6 sm:p-8 my-8">
                   <p className="text-xl text-gray-800 leading-relaxed mb-4">
                     The 18-month transformation delivered extraordinary results:
                   </p>

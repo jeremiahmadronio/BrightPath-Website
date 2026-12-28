@@ -152,7 +152,7 @@ export function ServiceInnovationLabs() {
               <div className="mb-12">
                 <h3 className="text-2xl font-serif text-navy mb-6">The 90-Day Innovation Sprint</h3>
                 <div className="space-y-6">
-                  <div className="border-l-2 border-gold pl-6 py-2">
+                  <div className="bg-gray-50/70 border border-navy/10 rounded-lg p-5">
                     <h4 className="text-lg font-semibold text-navy mb-2">Weeks 1-2: Discover</h4>
                     <p className="text-gray-700 mb-2">
                       Customer interviews, market research, pain point identification, and opportunity sizing.
@@ -162,7 +162,7 @@ export function ServiceInnovationLabs() {
                     </p>
                   </div>
 
-                  <div className="border-l-2 border-gold pl-6 py-2">
+                  <div className="bg-gray-50/70 border border-navy/10 rounded-lg p-5">
                     <h4 className="text-lg font-semibold text-navy mb-2">Weeks 3-5: Define</h4>
                     <p className="text-gray-700 mb-2">
                       Solution ideation, concept testing, business model design, and feasibility analysis.
@@ -172,7 +172,7 @@ export function ServiceInnovationLabs() {
                     </p>
                   </div>
 
-                  <div className="border-l-2 border-gold pl-6 py-2">
+                  <div className="bg-gray-50/70 border border-navy/10 rounded-lg p-5">
                     <h4 className="text-lg font-semibold text-navy mb-2">Weeks 6-10: Develop</h4>
                     <p className="text-gray-700 mb-2">
                       MVP build, prototype testing, user feedback, and iteration cycles.
@@ -182,7 +182,7 @@ export function ServiceInnovationLabs() {
                     </p>
                   </div>
 
-                  <div className="border-l-2 border-gold pl-6 py-2">
+                  <div className="bg-gray-50/70 border border-navy/10 rounded-lg p-5">
                     <h4 className="text-lg font-semibold text-navy mb-2">Weeks 11-12: Deploy</h4>
                     <p className="text-gray-700 mb-2">
                       Pilot launch, performance tracking, scaling plan, and commercialization roadmap.
@@ -197,7 +197,7 @@ export function ServiceInnovationLabs() {
               {/* Real Results */}
               <div className="mb-12">
                 <h3 className="text-2xl font-serif text-navy mb-6">Real Results</h3>
-                <div className="grid md:grid-cols-3 gap-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
                   <div className="bg-navy/5 p-6 rounded-lg">
                     <h4 className="font-semibold text-navy mb-2">Insurance Company - $8M New Revenue Stream</h4>
                     <p className="text-sm text-gray-700">
