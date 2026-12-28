@@ -53,7 +53,7 @@
 
 ---
 
-## 🎯 Overview
+##  Overview
 
 **BrightPath Consulting** is a modern, full-featured consulting website designed to showcase strategic consulting services, thought leadership, and client success stories. Built with React, TypeScript, and Tailwind CSS, it delivers exceptional performance and user experience across all devices.
 
