@@ -2,7 +2,6 @@
 
 A static frontend website for a consulting firm, built to showcase layout, typography, and responsive UI design.
 
-![BrightPath Preview](public/Gemini_Generated_Image_ptqt0rptqt0rptqt.png)
 
 ## Live Demo
 
